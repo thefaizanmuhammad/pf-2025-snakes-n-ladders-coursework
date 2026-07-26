@@ -29,14 +29,15 @@ app.js
 vercel.json
 ```
 
-## Run the browser version
-
-Open `index.html` through a local static server, or deploy the repository root to Vercel.
-
 ## Run the C++ version
 
 The console version uses Windows-specific headers and console APIs. Compile it on Windows using a compatible C++ compiler.
 
-## Repository link
+## Academic integrity note
 
-After creating the public GitHub repository, set `REPOSITORY_URL` near the top of `app.js`.
+The original C++ file is preserved in the `cpp` folder. The web version is a separate interface recreation that translates the same rules and game state into browser-based interaction.
+
+## Author
+
+**Faizan Muhammad**
+
