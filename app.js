@@ -1,6 +1,6 @@
 "use strict";
 
-const REPOSITORY_URL = "https://github.com/FAIZANMUHAMMAD-311/pf-2025-snakes-n-ladders-coursework";
+const REPOSITORY_URL = "https://github.com/thefaizanmuhammad/pf-2025-snakes-n-ladders-coursework";
 
 const SNAKES = new Map([
   [95, 77],
